@@ -1,1 +1,1 @@
-MONGO_URL="mongodb://localhost:27017/textimonail"
+MONGO_URL="mongodb+srv://Testimonail:siHhNTw69YFhtaDG@cluster0.duntwbz.mongodb.net/"

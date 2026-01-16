@@ -12,7 +12,9 @@
   "packageManager": "pnpm@10.15.1",
   "dependencies": {
     "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
     "jwt": "^0.2.0",
     "mongoose": "^9.1.3"
   }
